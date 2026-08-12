@@ -1,0 +1,93 @@
+{
+  "hero": {
+    "titulo": "Espaço Primavera",
+    "frase": "O cenário perfeito para a sua festa",
+    "imagem": "/images/salao-08-nivelada.jpg",
+    "ctaWhatsapp": "Fale no WhatsApp",
+    "ctaGaleria": "Ver o espaço"
+  },
+  "sobre": {
+    "titulo": "Sobre o Espaço Primavera",
+    "imagem": "/images/salao-05.jpg",
+    "paragrafos": [
+      "O Espaço Primavera é um salão de festas e eventos pensado para transformar datas especiais em memórias inesquecíveis. Com ambientes amplos, acabamento moderno e uma equipe atenta a cada detalhe, oferecemos a estrutura ideal para você aproveitar sua celebração sem se preocupar com mais nada.",
+      "Recebemos aniversários, chás revelação, formaturas, casamentos, confraternizações de empresas e diversos outros tipos de evento. Cada espaço foi projetado para unir conforto, elegância e praticidade, do salão principal à área da piscina.",
+      "Seja uma festa intimista ou uma grande celebração, o Espaço Primavera se adapta ao seu estilo para que o único trabalho da sua família seja aproveitar o momento."
+    ]
+  },
+  "estrutura": [
+    { "icone": "users", "titulo": "Capacidade", "texto": "Espaço amplo, preparado para eventos de pequeno, médio ou grande porte" },
+    { "icone": "car", "titulo": "Estacionamento", "texto": "Vagas de estacionamento disponíveis no local" },
+    { "icone": "snowflake", "titulo": "Ventilação", "texto": "Ambientes ventilados, com ventiladores para o conforto dos convidados" },
+    { "icone": "utensils", "titulo": "Cozinha e copa", "texto": "Cozinha equipada de apoio para bufê e bar" },
+    { "icone": "music", "titulo": "Som ambiente", "texto": "Estrutura de som pronta para a festa e a pista de dança" },
+    { "icone": "waves", "titulo": "Piscina", "texto": "Área externa com piscina para eventos de dia" },
+    { "icone": "sparkles", "titulo": "Decoração", "texto": "Ambiente neutro e versátil, pronto para receber a decoração do seu tema" },
+    { "icone": "accessibility", "titulo": "Acessibilidade", "texto": "Entrada acessível para pessoas com mobilidade reduzida" }
+  ],
+  "galeria": [
+    { "src": "/images/salao-06.jpg", "alt": "Camarim com poltrona amarela e arco de flores para os aniversariantes" },
+    { "src": "/images/salao-08-nivelada.jpg", "alt": "Área da piscina do Espaço Primavera" },
+    { "src": "/images/salao-04.jpg", "alt": "Salão de festas amplo com piso e paredes em mármore" },
+    { "src": "/images/salao-05.jpg", "alt": "Salão de festas amplo, outra vista" },
+    { "src": "/images/salao-03.jpg", "alt": "Área externa com bar e churrasqueira em mármore preto" },
+    { "src": "/images/salao-07.jpg", "alt": "Bar interno com iluminação e geladeira expositora" },
+    { "src": "/images/salao-01.jpg", "alt": "Banheiros amplos e modernos" },
+    { "src": "/images/salao-02.jpg", "alt": "Banheiros com acabamento em mármore" },
+    { "src": "/images/evento-02.jpg", "alt": "Debutante com vestido dourado e fogos de artifício no Espaço Primavera" },
+    { "src": "/images/evento-06.jpg", "alt": "Debutante com vestido azul royal e arco de flores" },
+    { "src": "/images/evento-15.jpg", "alt": "Debutante se preparando no camarim antes dos 15 anos" },
+    { "src": "/images/evento-16.jpg", "alt": "Festa de 15 anos com convidados e decoração azul e dourada" },
+    { "src": "/images/evento-17.jpg", "alt": "Debutante com vestido rosa e decoração de borboletas" },
+    { "src": "/images/evento-01.jpg", "alt": "Aniversário com tema fundo do mar e mesa de doces" },
+    { "src": "/images/evento-05.jpg", "alt": "Aniversário infantil colorido com balões" },
+    { "src": "/images/evento-14.jpg", "alt": "Bolo temático do Mickey e da Minnie" },
+    { "src": "/images/evento-10.jpg", "alt": "Aniversário de 1 ano com tema Rei Leão" },
+    { "src": "/images/evento-12.jpg", "alt": "Decoração temática do Rei Leão" },
+    { "src": "/images/evento-08.jpg", "alt": "Decoração de aniversário com tema do Flamengo" },
+    { "src": "/images/evento-07.jpg", "alt": "Casal em chá revelação com blocos escrito BABY" },
+    { "src": "/images/evento-09.jpg", "alt": "Família reunida em chá revelação na área da piscina" },
+    { "src": "/images/evento-03.jpg", "alt": "Casamento realizado no Espaço Primavera" },
+    { "src": "/images/evento-04.jpg", "alt": "Cerimônia de casamento com celebrante e convidados" },
+    { "src": "/images/evento-13.jpg", "alt": "Jantar formal com convidados no salão" },
+    { "src": "/images/evento-11.jpg", "alt": "Casal celebrando em decoração romântica com coração luminoso" },
+    { "src": "/images/evento-18.jpg", "alt": "Debutante com vestido dourado entre fogos de artifício" },
+    { "src": "/images/evento-19.jpg", "alt": "Noivos se cumprimentando durante a cerimônia de casamento" },
+    { "src": "/images/evento-20.jpg", "alt": "Aniversariante com vestido rosa na área da piscina" },
+    { "src": "/images/evento-21.jpg", "alt": "Aniversariante com vestido rosa em frente à parede do Espaço Primavera" },
+    { "src": "/images/evento-22.jpg", "alt": "Aniversário de 4 anos com decoração colorida" },
+    { "src": "/images/evento-23.jpg", "alt": "Casal em momento emocionante de chá revelação" },
+    { "src": "/images/evento-24.jpg", "alt": "Revelação do sexo do bebê com fumaça rosa na área da piscina" },
+    { "src": "/images/evento-25.jpg", "alt": "Retrato de aniversariante de 15 anos em cavalete" },
+    { "src": "/images/evento-26.jpg", "alt": "Debutante com vestido azul e letreiro luminoso 15 anos" },
+    { "src": "/images/evento-27.jpg", "alt": "Mesas decoradas para jantar de gala no salão" },
+    { "src": "/images/evento-28.jpg", "alt": "Decoração completa com personagens da Disney" },
+    { "src": "/images/evento-29.jpg", "alt": "Debutante se arrumando no camarim antes da festa" },
+    { "src": "/images/evento-30.jpg", "alt": "Discurso emocionante na festa de 15 anos" },
+    { "src": "/images/evento-31.jpg", "alt": "Corte de honra na entrada da festa de 15 anos" },
+    { "src": "/images/evento-32.jpg", "alt": "Bolo temático de borboletas para aniversário" },
+    { "src": "/images/evento-33.jpg", "alt": "Aniversariante sorridente com tema de borboletas" }
+  ],
+  "videos": [
+    { "src": "/videos/video-01.mp4", "poster": "/videos/video-01-poster.jpg", "titulo": "Cozinha de apoio do salão" },
+    { "src": "/videos/video-02.mp4", "poster": "/videos/video-02-poster.jpg", "titulo": "Preparativos de um chá revelação na área da piscina" },
+    { "src": "/videos/video-03.mp4", "poster": "/videos/video-03-poster.jpg", "titulo": "Chá revelação decorado no Espaço Primavera" },
+    { "src": "/videos/video-04.mp4", "poster": "/videos/video-04-poster.jpg", "titulo": "Decoração de aniversário com painel de paetês e letreiro neon" },
+    { "src": "/videos/video-05.mp4", "poster": "/videos/video-05-poster.jpg", "titulo": "Festa à noite com a pista de dança lotada" },
+    { "src": "/videos/video-06.mp4", "poster": "/videos/video-06-poster.jpg", "titulo": "Decoração de aniversário em tons de azul e prata" },
+    { "src": "/videos/video-07.mp4", "poster": "/videos/video-07-poster.jpg", "titulo": "Tour pela área da piscina do Espaço Primavera" }
+  ],
+  "depoimentos": [
+    { "nome": "Arielle Felix", "texto": "Salão maravilhoso! Muito espaçoso e extremamente organizado. Nas fotos já dá pra ver que é incrível, mas pessoalmente é muito mais! Recomendo!", "exemplo": false },
+    { "nome": "Lívia Auer", "texto": "Amei o salão, muito satisfeita, tudo novo, atendimento super humano; com certeza farei festa mais vezes!", "exemplo": false },
+    { "nome": "Rosana Ernest", "texto": "Salão lindo, tudo novinho, fácil localização e área de lazer maravilhosa.", "exemplo": false }
+  ],
+  "contato": {
+    "endereco": "Rua Nossa Senhora da Conceição, 96 — Queimados, RJ",
+    "telefoneExibicao": "(21) 98254-2783",
+    "whatsapp": "5521982542783",
+    "instagramHandle": "@espacoprimaveraoficial",
+    "instagramUrl": "https://www.instagram.com/espacoprimaveraoficial/",
+    "horario": "Todos os dias, das 10:00 às 22:00"
+  }
+}

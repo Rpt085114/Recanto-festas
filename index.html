@@ -1,0 +1,791 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Espaço Primavera — Salão de Festas e Eventos em Queimados, RJ</title>
+  <meta name="description" content="Espaço Primavera: salão de festas e eventos em Queimados, RJ. Ambiente moderno, piscina e estrutura completa para aniversários, casamentos, formaturas e confraternizações. Fale no WhatsApp e agende sua visita." />
+  <meta name="theme-color" content="#ffffff" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Espaço Primavera — Salão de Festas e Eventos" />
+  <meta property="og:description" content="O cenário perfeito para a sua festa. Salão de festas e eventos em Queimados, RJ, com estrutura completa e área de piscina." />
+  <meta property="og:image" content="/images/salao-08-nivelada.jpg" />
+  <meta property="og:locale" content="pt_BR" />
+
+  <link rel="icon" href="/images/logo.jpg" />
+  <link rel="preload" as="image" href="/images/salao-08-nivelada.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600;700&display=swap" />
+
+  <style>
+    /* ---------- Reset & base ---------- */
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      color: var(--cor-texto);
+      background: var(--cor-fundo);
+      -webkit-font-smoothing: antialiased;
+    }
+    img { max-width: 100%; display: block; }
+    a { color: inherit; text-decoration: none; }
+    ul { list-style: none; margin: 0; padding: 0; }
+    h1, h2, h3 { font-family: 'Fraunces', Georgia, serif; font-weight: 600; line-height: 1.15; margin: 0 0 .5rem; color: var(--cor-titulo); }
+    p { line-height: 1.7; margin: 0 0 1rem; }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
+    }
+
+    /* ---------- Tokens ---------- */
+    :root {
+      --cor-fundo: #ffffff;
+      --cor-fundo-alt: #faf8f6;
+      --cor-texto: #4a453f;
+      --cor-titulo: #221f1c;
+      --cor-primaria: #c76b5e;      /* terracota/rosa floral */
+      --cor-primaria-escura: #a5493d;
+      --cor-secundaria: #6b7f5c;    /* verde folha suave */
+      --cor-dourado: #b98a4a;
+      --cor-borda: #ece6df;
+      --sombra: 0 10px 30px -12px rgba(34, 31, 28, 0.18);
+      --sombra-lg: 0 24px 60px -20px rgba(34, 31, 28, 0.35);
+      --raio: 14px;
+      --container: 1180px;
+      --ease: cubic-bezier(.22, .75, .28, 1);
+    }
+
+    .container {
+      max-width: var(--container);
+      margin: 0 auto;
+      padding: 0 1.5rem;
+      position: relative;
+      z-index: 2;
+    }
+
+    .skip-link {
+      position: absolute;
+      left: -9999px;
+      top: 0;
+      background: var(--cor-primaria);
+      color: #fff;
+      padding: .75rem 1.25rem;
+      z-index: 999;
+      border-radius: 0 0 8px 0;
+    }
+    .skip-link:focus { left: 0; }
+
+    .eyebrow {
+      display: inline-block;
+      font-size: .8rem;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      color: var(--cor-primaria-escura);
+      font-weight: 600;
+      margin-bottom: .5rem;
+    }
+
+    .section-heading { text-align: center; max-width: 640px; margin: 0 auto 3rem; }
+    .section-heading h2 { font-size: clamp(1.7rem, 3vw, 2.4rem); }
+
+    /* ---------- Buttons ---------- */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: .5rem;
+      padding: .7rem 1.4rem;
+      border-radius: 999px;
+      font-weight: 600;
+      font-size: .95rem;
+      border: 1px solid transparent;
+      transition: transform .3s var(--ease), box-shadow .3s var(--ease), background-color .25s ease, color .25s ease;
+      white-space: nowrap;
+    }
+    .btn:hover { transform: translateY(-2px); }
+    .btn:active { transform: translateY(0) scale(.98); }
+    .btn .icon { width: 18px; height: 18px; fill: currentColor; }
+
+    .btn--whatsapp { background: #25D366; color: #fff; }
+    .btn--whatsapp:hover { background: #1fbd5a; box-shadow: 0 8px 20px -6px rgba(37,211,102,.55); }
+
+    .btn--primary { background: var(--cor-primaria); color: #fff; }
+    .btn--primary:hover { background: var(--cor-primaria-escura); box-shadow: 0 8px 20px -6px rgba(199,107,94,.5); }
+
+    .btn--outline { background: rgba(255,255,255,.08); color: #fff; border-color: rgba(255,255,255,.65); backdrop-filter: blur(2px); }
+    .btn--outline:hover { background: #fff; color: var(--cor-titulo); }
+
+    .btn--lg { padding: .9rem 1.8rem; font-size: 1rem; }
+
+    /* ---------- Header ---------- */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(255,255,255,.88);
+      backdrop-filter: saturate(180%) blur(10px);
+      border-bottom: 1px solid transparent;
+      box-shadow: 0 0 0 rgba(34,31,28,0);
+      transition: box-shadow .35s var(--ease), border-color .35s var(--ease), background-color .35s var(--ease);
+    }
+    .site-header.is-scrolled {
+      border-bottom-color: var(--cor-borda);
+      box-shadow: 0 8px 24px -18px rgba(34,31,28,.4);
+    }
+    .site-header__inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      padding: .7rem 1.5rem;
+      transition: padding .3s var(--ease);
+    }
+    .site-header.is-scrolled .site-header__inner { padding: .5rem 1.5rem; }
+    .brand { display: flex; align-items: center; gap: .6rem; transition: opacity .2s ease; }
+    .brand:hover { opacity: .8; }
+    .brand__logo { border-radius: 8px; object-fit: cover; }
+    .brand__name { font-family: 'Fraunces', serif; font-weight: 600; font-size: 1.15rem; color: var(--cor-titulo); }
+
+    .nav__list { display: flex; gap: 1.75rem; }
+    .nav__list a {
+      font-size: .95rem;
+      font-weight: 500;
+      color: var(--cor-texto);
+      position: relative;
+      padding: .3rem 0;
+      transition: color .2s ease;
+    }
+    .nav__list a:hover { color: var(--cor-primaria-escura); }
+    .nav__list a::after {
+      content: '';
+      position: absolute;
+      left: 0; bottom: -2px;
+      width: 0; height: 2px;
+      background: var(--cor-primaria);
+      transition: width .25s ease;
+    }
+    .nav__list a:hover::after { width: 100%; }
+
+    .site-header__actions { display: flex; align-items: center; gap: .9rem; }
+
+    .hamburger {
+      display: none;
+      flex-direction: column;
+      justify-content: center;
+      gap: 5px;
+      width: 40px;
+      height: 40px;
+      background: none;
+      border: none;
+      cursor: pointer;
+    }
+    .hamburger span { display: block; height: 2px; width: 22px; background: var(--cor-titulo); transition: transform .25s ease, opacity .25s ease; margin: 0 auto; }
+    .hamburger[aria-expanded="true"] span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+    .hamburger[aria-expanded="true"] span:nth-child(2) { opacity: 0; }
+    .hamburger[aria-expanded="true"] span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+
+    /* ---------- Hero ---------- */
+    .hero {
+      position: relative;
+      min-height: 92vh;
+      display: flex;
+      align-items: center;
+      overflow: hidden;
+      color: #fff;
+    }
+    .hero__bg { position: absolute; inset: 0; z-index: 0; }
+    .hero__bg img { width: 100%; height: 100%; object-fit: cover; }
+    .hero__overlay {
+      position: absolute; inset: 0;
+      background:
+        linear-gradient(180deg, rgba(20,18,16,.55) 0%, rgba(20,18,16,.28) 45%, rgba(20,18,16,.78) 100%),
+        linear-gradient(20deg, rgba(199,107,94,.42) 0%, rgba(199,107,94,0) 55%),
+        linear-gradient(200deg, rgba(107,127,92,.28) 0%, rgba(107,127,92,0) 50%);
+    }
+    .hero__content { position: relative; z-index: 1; padding-top: 4rem; padding-bottom: 4rem; }
+    .hero h1 { font-size: clamp(2.4rem, 6vw, 4.2rem); color: #fff; margin-bottom: .75rem; }
+    .hero__frase { font-size: clamp(1.05rem, 2vw, 1.35rem); max-width: 30ch; color: #f4efe9; margin-bottom: 2rem; }
+    .hero__ctas { display: flex; flex-wrap: wrap; gap: 1rem; }
+
+    .hero__logo {
+      width: 168px;
+      aspect-ratio: 10 / 7;
+      border-radius: 16px;
+      overflow: hidden;
+      background: #fff;
+      box-shadow: var(--sombra-lg);
+      margin-bottom: 1.75rem;
+    }
+    .hero__logo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: top center;
+    }
+
+    @keyframes hero-zoom {
+      from { transform: scale(1.1); }
+      to { transform: scale(1); }
+    }
+    .hero__bg img {
+      animation: hero-zoom 8s var(--ease) forwards;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .hero__bg img { animation: none; }
+    }
+
+    /* ---------- Reveal animation ---------- */
+    [data-reveal] {
+      opacity: 0;
+      transform: translateY(28px);
+      transition: opacity .8s var(--ease), transform .8s var(--ease);
+    }
+    [data-reveal].is-visible { opacity: 1; transform: translateY(0); }
+
+    [data-reveal-hero] {
+      opacity: 0;
+      transform: translateY(18px);
+      transition: opacity .8s var(--ease), transform .8s var(--ease);
+    }
+    [data-reveal-hero].is-visible { opacity: 1; transform: translateY(0); }
+
+    /* ---------- Sobre ---------- */
+    .sobre { padding: 6rem 0; background: var(--cor-fundo); }
+    .sobre__grid { display: grid; grid-template-columns: 1.1fr .9fr; gap: 3.5rem; align-items: center; }
+    .sobre__texto h2 { font-size: clamp(1.7rem, 3vw, 2.4rem); }
+    .sobre__paragrafos p { color: var(--cor-texto); }
+    .sobre__imagem img { border-radius: var(--raio); box-shadow: var(--sombra); aspect-ratio: 4/5; object-fit: cover; width: 100%; }
+
+    /* ---------- Estrutura ---------- */
+    .estrutura { padding: 6rem 0; background: var(--cor-fundo-alt); }
+    .estrutura__grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.5rem; }
+    .estrutura__item {
+      background: #fff;
+      border: 1px solid var(--cor-borda);
+      border-radius: var(--raio);
+      padding: 1.75rem 1.5rem;
+      transition: transform .25s ease, box-shadow .25s ease;
+    }
+    .estrutura__item:hover { transform: translateY(-4px); box-shadow: var(--sombra); }
+    .estrutura__icone {
+      width: 46px; height: 46px;
+      display: flex; align-items: center; justify-content: center;
+      border-radius: 12px;
+      background: color-mix(in srgb, var(--cor-primaria) 14%, white);
+      color: var(--cor-primaria-escura);
+      margin-bottom: 1rem;
+    }
+    .estrutura__icone svg { width: 24px; height: 24px; stroke: currentColor; fill: none; stroke-width: 1.8; }
+    .estrutura__item h3 { font-size: 1.05rem; margin-bottom: .35rem; font-family: 'Inter', sans-serif; font-weight: 600; }
+    .estrutura__item p { font-size: .92rem; color: #746e66; margin: 0; }
+
+    /* ---------- Galeria ---------- */
+    .galeria { padding: 6rem 0; background: var(--cor-fundo); }
+    .galeria__grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      grid-auto-rows: 220px;
+      gap: 1rem;
+    }
+    .galeria__item {
+      position: relative;
+      border-radius: var(--raio);
+      overflow: hidden;
+      cursor: pointer;
+    }
+    .galeria__item img {
+      width: 100%; height: 100%; object-fit: cover;
+      transition: transform .6s var(--ease);
+    }
+    .galeria__item:hover img { transform: scale(1.08); }
+    .galeria__item:nth-child(6n+1) { grid-column: span 2; grid-row: span 2; }
+    .galeria__item::after {
+      content: '';
+      position: absolute; inset: 0;
+      background: linear-gradient(0deg, rgba(0,0,0,.35), transparent 45%);
+      opacity: 0;
+      transition: opacity .35s ease;
+    }
+    .galeria__item:hover::after { opacity: 1; }
+
+    /* ---------- Vídeos ---------- */
+    .videos { padding: 6rem 0; background: var(--cor-fundo-alt); }
+    .videos__grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.5rem;
+    }
+    .video-card {
+      border-radius: var(--raio);
+      overflow: hidden;
+      box-shadow: var(--sombra);
+      background: #000;
+    }
+    .video-card__frame {
+      display: block;
+      width: 100%;
+      aspect-ratio: 9 / 16;
+      border: none;
+      padding: 0;
+      cursor: pointer;
+      position: relative;
+      background: linear-gradient(160deg, #2a2620, #14120f);
+      overflow: hidden;
+    }
+    .video-card__poster {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform .5s var(--ease);
+    }
+    .video-card__frame:hover .video-card__poster { transform: scale(1.05); }
+    .video-card__frame::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(0deg, rgba(0,0,0,.55) 0%, rgba(0,0,0,.05) 45%, rgba(0,0,0,.25) 100%);
+    }
+    .video-card__play-icon {
+      position: absolute;
+      inset: 0;
+      z-index: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .video-card__play-icon svg {
+      width: 54px; height: 54px;
+      fill: #fff;
+      margin-left: 4px;
+      filter: drop-shadow(0 4px 14px rgba(0,0,0,.55));
+      transition: transform .25s var(--ease);
+    }
+    .video-card__frame:hover .video-card__play-icon svg { transform: scale(1.1); }
+    .video-card__title {
+      margin: 0;
+      padding: .8rem 1rem;
+      font-size: .88rem;
+      font-weight: 500;
+      color: var(--cor-texto);
+      background: #fff;
+    }
+    .video-card__video {
+      display: block;
+      width: 100%;
+      aspect-ratio: 9 / 16;
+      background: #000;
+    }
+    .video-card.is-playing { box-shadow: var(--sombra-lg); }
+
+    /* ---------- Depoimentos ---------- */
+    .depoimentos { padding: 6rem 0; background: var(--cor-fundo-alt); }
+    .depoimentos__grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
+    .depoimento {
+      background: #fff;
+      border: 1px solid var(--cor-borda);
+      border-radius: var(--raio);
+      padding: 1.75rem;
+      position: relative;
+      transition: transform .3s var(--ease), box-shadow .3s var(--ease);
+    }
+    .depoimento:hover { transform: translateY(-4px); box-shadow: var(--sombra); }
+    .depoimento::before {
+      content: '\201C';
+      font-family: 'Fraunces', serif;
+      font-size: 3rem;
+      color: color-mix(in srgb, var(--cor-primaria) 35%, white);
+      line-height: 1;
+      display: block;
+      margin-bottom: .25rem;
+    }
+    .depoimento p.depoimento__texto { color: var(--cor-texto); font-style: italic; }
+    .depoimento__nome { font-weight: 600; color: var(--cor-titulo); font-size: .92rem; margin: 0; }
+    .depoimento__badge { font-size: .72rem; color: #a89f94; display: block; margin-top: .15rem; }
+
+    /* ---------- Localização ---------- */
+    .localizacao { padding: 6rem 0; background: var(--cor-fundo); }
+    .localizacao__grid { display: grid; grid-template-columns: .9fr 1.1fr; gap: 3rem; align-items: stretch; }
+    .localizacao__info { display: flex; flex-direction: column; justify-content: center; }
+    .localizacao__info p { font-size: 1.05rem; }
+    .localizacao__info .btn { align-self: flex-start; margin-top: .5rem; }
+    .localizacao__mapa { min-height: 340px; border-radius: var(--raio); overflow: hidden; box-shadow: var(--sombra); }
+
+    /* ---------- Rodapé ---------- */
+    .rodape { background: #211e1a; color: #e9e4dd; padding: 4.5rem 0 0; }
+    .rodape__grid { display: grid; grid-template-columns: 1fr 1.4fr 1fr; gap: 2.5rem; padding-bottom: 3rem; border-bottom: 1px solid rgba(255,255,255,.1); align-items: start; }
+    .rodape__marca { display: flex; gap: .8rem; align-items: center; }
+    .rodape__marca img { border-radius: 8px; }
+    .rodape__marca p { margin: 0; font-family: 'Fraunces', serif; font-size: 1.05rem; color: #fff; }
+    .rodape__info h3 { color: #fff; font-size: 1.05rem; margin-bottom: 1rem; font-family: 'Inter', sans-serif; }
+    .rodape__info p { margin: 0 0 .6rem; font-size: .93rem; color: #cfc8bf; }
+    .rodape__info a:hover { color: var(--cor-primaria); }
+    .rodape__cta { display: flex; align-items: flex-start; justify-content: flex-start; }
+    .rodape__baixo { text-align: center; padding: 1.5rem 0; font-size: .82rem; color: #a49c90; }
+
+    /* ---------- Responsivo ---------- */
+    @media (max-width: 980px) {
+      .sobre__grid, .localizacao__grid { grid-template-columns: 1fr; }
+      .sobre__imagem { order: -1; }
+      .estrutura__grid { grid-template-columns: repeat(2, 1fr); }
+      .videos__grid { grid-template-columns: repeat(2, 1fr); }
+      .depoimentos__grid { grid-template-columns: 1fr; }
+      .rodape__grid { grid-template-columns: 1fr; text-align: left; }
+      .rodape__cta { justify-content: flex-start; }
+    }
+
+    @media (max-width: 860px) {
+      .nav { position: fixed; inset: 64px 0 auto 0; background: #fff; border-bottom: 1px solid var(--cor-borda); box-shadow: var(--sombra); transform: translateY(-130%); transition: transform .3s ease; }
+      .nav.is-open { transform: translateY(0); }
+      .nav__list { flex-direction: column; padding: 1.5rem; gap: 1.1rem; }
+      .site-header__actions .btn--whatsapp span { display: none; }
+      .hamburger { display: flex; }
+      .galeria__grid { grid-template-columns: repeat(2, 1fr); grid-auto-rows: 170px; }
+      .galeria__item:nth-child(6n+1) { grid-column: span 2; grid-row: span 1; }
+    }
+
+    @media (max-width: 600px) {
+      .site-header__actions .btn--whatsapp { padding: .6rem; }
+      .hero { min-height: 100svh; }
+      .hero__ctas { flex-direction: column; align-items: flex-start; }
+      .estrutura__grid { grid-template-columns: 1fr; }
+      .galeria__grid { grid-template-columns: 1fr 1fr; }
+      .videos__grid { grid-template-columns: 1fr 1fr; gap: 1rem; }
+      .hero__logo { width: 132px; }
+    }
+
+    /* ---------- Lightbox ---------- */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      z-index: 200;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: rgba(15, 13, 11, 0.92);
+      opacity: 0;
+      transition: opacity .25s ease;
+      padding: 2rem;
+    }
+    .lightbox[hidden] { display: none; }
+    .lightbox.is-visible { opacity: 1; }
+    .lightbox__img {
+      max-width: min(90vw, 1100px);
+      max-height: 85vh;
+      border-radius: 10px;
+      box-shadow: var(--sombra-lg);
+      transform: scale(.97);
+      transition: transform .3s var(--ease);
+    }
+    .lightbox.is-visible .lightbox__img { transform: scale(1); }
+    .lightbox__close, .lightbox__nav {
+      position: absolute;
+      background: rgba(255,255,255,.12);
+      border: 1px solid rgba(255,255,255,.3);
+      color: #fff;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: background-color .2s ease, transform .2s var(--ease);
+    }
+    .lightbox__close:hover, .lightbox__nav:hover { background: rgba(255,255,255,.25); transform: scale(1.06); }
+    .lightbox__close {
+      top: 1.25rem; right: 1.25rem;
+      width: 44px; height: 44px;
+      font-size: 1.6rem;
+      line-height: 1;
+      display: flex; align-items: center; justify-content: center;
+    }
+    .lightbox__nav {
+      top: 50%;
+      transform: translateY(-50%);
+      width: 52px; height: 52px;
+      font-size: 2rem;
+      line-height: 1;
+      display: flex; align-items: center; justify-content: center;
+    }
+    .lightbox__nav--prev { left: 1.25rem; }
+    .lightbox__nav--next { right: 1.25rem; }
+
+    @media (max-width: 600px) {
+      .lightbox { padding: 1rem; }
+      .lightbox__nav { width: 42px; height: 42px; font-size: 1.6rem; }
+      .lightbox__close { width: 38px; height: 38px; font-size: 1.3rem; top: .75rem; right: .75rem; }
+      .lightbox__nav--prev { left: .5rem; }
+      .lightbox__nav--next { right: .5rem; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .lightbox, .lightbox__img { transition: none; }
+    }
+
+    /* ---------- Botões flutuantes ---------- */
+    .floating-contact {
+      position: fixed;
+      right: 1.25rem;
+      bottom: 1.25rem;
+      z-index: 150;
+      display: flex;
+      flex-direction: column;
+      gap: .75rem;
+    }
+    .fab {
+      width: 56px;
+      height: 56px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      box-shadow: var(--sombra-lg);
+      opacity: 0;
+      transform: translateY(12px) scale(.9);
+      animation: fab-in .5s var(--ease) forwards;
+      transition: transform .25s var(--ease), box-shadow .25s var(--ease);
+    }
+    .fab:nth-child(1) { animation-delay: .5s; }
+    .fab:nth-child(2) { animation-delay: .65s; }
+    .fab:hover { transform: translateY(-3px) scale(1.06); box-shadow: 0 20px 40px -12px rgba(0,0,0,.4); }
+    .fab svg { width: 28px; height: 28px; }
+    .fab--whatsapp { background: #25D366; }
+    .fab--instagram { background: radial-gradient(circle at 30% 107%, #fdf497 0%, #fdf497 5%, #fd5949 45%, #d6249f 60%, #285AEB 90%); }
+
+    @keyframes fab-in {
+      to { opacity: 1; transform: translateY(0) scale(1); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .fab { animation: none; opacity: 1; transform: none; }
+    }
+    @media (max-width: 600px) {
+      .floating-contact { right: 1rem; bottom: 1rem; gap: .6rem; }
+      .fab { width: 50px; height: 50px; }
+      .fab svg { width: 24px; height: 24px; }
+    }
+
+    /* ---------- Balões ---------- */
+    .balloon-field {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 1;
+      overflow: hidden;
+    }
+    .balloon-item {
+      position: absolute;
+      top: var(--y);
+      left: var(--x);
+      opacity: .55;
+      will-change: transform;
+    }
+    .balloon-item svg { width: var(--size, 70px); height: auto; display: block; }
+    @media (prefers-reduced-motion: reduce) {
+      .balloon-field { display: none; }
+    }
+    @media (max-width: 700px) {
+      .balloon-item { --size: 46px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="balloon-field" id="balloon-field" aria-hidden="true">
+    <span class="balloon-item" data-speed="0.18" style="--x:2%; --y:8%; --size:90px;">
+      <svg viewBox="0 0 40 70"><ellipse cx="20" cy="22" rx="18" ry="22" fill="#c76b5e"/><path d="M20 44 16 50 20 47 24 50Z" fill="#c76b5e"/><path d="M20 50c-5 5 5 10 0 16" stroke="rgba(255,255,255,.45)" stroke-width="1.5" fill="none"/></svg>
+    </span>
+    <span class="balloon-item" data-speed="0.32" style="--x:9%; --y:52%; --size:60px;">
+      <svg viewBox="0 0 40 70"><ellipse cx="20" cy="22" rx="18" ry="22" fill="#e0b04a"/><path d="M20 44 16 50 20 47 24 50Z" fill="#e0b04a"/><path d="M20 50c-5 5 5 10 0 16" stroke="rgba(255,255,255,.45)" stroke-width="1.5" fill="none"/></svg>
+    </span>
+    <span class="balloon-item" data-speed="0.24" style="--x:24%; --y:22%; --size:70px;">
+      <svg viewBox="0 0 40 70"><ellipse cx="20" cy="22" rx="18" ry="22" fill="#6b7f5c"/><path d="M20 44 16 50 20 47 24 50Z" fill="#6b7f5c"/><path d="M20 50c-5 5 5 10 0 16" stroke="rgba(255,255,255,.45)" stroke-width="1.5" fill="none"/></svg>
+    </span>
+    <span class="balloon-item" data-speed="0.4" style="--x:45%; --y:68%; --size:55px;">
+      <svg viewBox="0 0 40 70"><ellipse cx="20" cy="22" rx="18" ry="22" fill="#d98a8a"/><path d="M20 44 16 50 20 47 24 50Z" fill="#d98a8a"/><path d="M20 50c-5 5 5 10 0 16" stroke="rgba(255,255,255,.45)" stroke-width="1.5" fill="none"/></svg>
+    </span>
+    <span class="balloon-item" data-speed="0.2" style="--x:66%; --y:12%; --size:80px;">
+      <svg viewBox="0 0 40 70"><ellipse cx="20" cy="22" rx="18" ry="22" fill="#6ea8c9"/><path d="M20 44 16 50 20 47 24 50Z" fill="#6ea8c9"/><path d="M20 50c-5 5 5 10 0 16" stroke="rgba(255,255,255,.45)" stroke-width="1.5" fill="none"/></svg>
+    </span>
+    <span class="balloon-item" data-speed="0.28" style="--x:82%; --y:58%; --size:65px;">
+      <svg viewBox="0 0 40 70"><ellipse cx="20" cy="22" rx="18" ry="22" fill="#c76b5e"/><path d="M20 44 16 50 20 47 24 50Z" fill="#c76b5e"/><path d="M20 50c-5 5 5 10 0 16" stroke="rgba(255,255,255,.45)" stroke-width="1.5" fill="none"/></svg>
+    </span>
+    <span class="balloon-item" data-speed="0.15" style="--x:91%; --y:28%; --size:95px;">
+      <svg viewBox="0 0 40 70"><ellipse cx="20" cy="22" rx="18" ry="22" fill="#e0b04a"/><path d="M20 44 16 50 20 47 24 50Z" fill="#e0b04a"/><path d="M20 50c-5 5 5 10 0 16" stroke="rgba(255,255,255,.45)" stroke-width="1.5" fill="none"/></svg>
+    </span>
+  </div>
+
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="site-header" id="topo">
+    <div class="container site-header__inner">
+      <a href="#topo" class="brand">
+        <img src="/images/logo.jpg" alt="Espaço Primavera" class="brand__logo" width="40" height="40" />
+        <span class="brand__name">Espaço Primavera</span>
+      </a>
+
+      <nav class="nav" id="nav">
+        <ul class="nav__list">
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#estrutura">Espaço</a></li>
+          <li><a href="#galeria">Galeria</a></li>
+          <li><a href="#videos">Vídeos</a></li>
+          <li><a href="#depoimentos">Depoimentos</a></li>
+          <li><a href="#localizacao">Localização</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+
+      <div class="site-header__actions">
+        <a class="btn btn--whatsapp" id="whatsapp-header" href="https://wa.me/5521982542783" target="_blank" rel="noopener">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.6 6.3A8.8 8.8 0 0 0 3.7 16.9L3 21l4.2-.7a8.8 8.8 0 0 0 12.5-8 8.8 8.8 0 0 0-2.1-6zM12 19.4a7.4 7.4 0 0 1-3.8-1l-.3-.2-2.5.4.4-2.4-.2-.3A7.4 7.4 0 1 1 19.4 12 7.4 7.4 0 0 1 12 19.4zm4-5.5c-.2-.1-1.3-.6-1.5-.7s-.4-.1-.5.1-.6.7-.7.9-.3.2-.5.1a6 6 0 0 1-1.8-1.1 6.7 6.7 0 0 1-1.2-1.5c-.1-.2 0-.4.1-.5l.4-.4.2-.4v-.4c-.1-.1-.5-1.3-.7-1.7s-.4-.4-.5-.4h-.4a.9.9 0 0 0-.6.3 2.7 2.7 0 0 0-.8 2 4.6 4.6 0 0 0 1 2.5 10.6 10.6 0 0 0 4.1 3.6c.6.2 1 .4 1.4.5a3.3 3.3 0 0 0 1.5.1 2.5 2.5 0 0 0 1.6-1.1 2 2 0 0 0 .1-1.1c-.1-.1-.2-.2-.4-.3z"/></svg>
+          <span>Fale no WhatsApp</span>
+        </a>
+        <button class="hamburger" id="hamburger" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <section class="hero" id="hero">
+      <div class="hero__bg">
+        <img id="hero-img" src="/images/salao-08-nivelada.jpg" alt="Área da piscina do Espaço Primavera, nivelada" fetchpriority="high" />
+        <div class="hero__overlay"></div>
+      </div>
+      <div class="container hero__content">
+        <div class="hero__logo" data-reveal-hero>
+          <img src="/images/logo.jpg" alt="Espaço Primavera" width="220" height="154" />
+        </div>
+        <h1 id="hero-titulo" data-reveal-hero>Espaço Primavera</h1>
+        <p class="hero__frase" id="hero-frase" data-reveal-hero>O cenário perfeito para a sua festa</p>
+        <div class="hero__ctas" data-reveal-hero>
+          <a class="btn btn--whatsapp btn--lg" id="whatsapp-hero" href="https://wa.me/5521982542783" target="_blank" rel="noopener">
+            <span id="hero-cta-whatsapp">Fale no WhatsApp</span>
+          </a>
+          <a class="btn btn--outline btn--lg" href="#galeria" data-scroll>
+            <span id="hero-cta-galeria">Ver o espaço</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="sobre" id="sobre">
+      <div class="container sobre__grid">
+        <div class="sobre__texto" data-reveal>
+          <span class="eyebrow">Sobre nós</span>
+          <h2 id="sobre-titulo">Sobre o Espaço Primavera</h2>
+          <div id="sobre-paragrafos" class="sobre__paragrafos"></div>
+        </div>
+        <div class="sobre__imagem" data-reveal>
+          <img id="sobre-img" src="/images/salao-05.jpg" alt="Ambiente interno do Espaço Primavera" loading="lazy" width="600" height="750" />
+        </div>
+      </div>
+    </section>
+
+    <section class="estrutura" id="estrutura">
+      <div class="container">
+        <div class="section-heading" data-reveal>
+          <span class="eyebrow">Estrutura</span>
+          <h2>O que oferecemos</h2>
+        </div>
+        <div class="estrutura__grid" id="estrutura-grid"></div>
+      </div>
+    </section>
+
+    <section class="galeria" id="galeria">
+      <div class="container">
+        <div class="section-heading" data-reveal>
+          <span class="eyebrow">Galeria</span>
+          <h2>Conheça o espaço</h2>
+        </div>
+        <div class="galeria__grid" id="galeria-grid"></div>
+      </div>
+    </section>
+
+    <section class="videos" id="videos">
+      <div class="container">
+        <div class="section-heading" data-reveal>
+          <span class="eyebrow">Vídeos</span>
+          <h2>Veja o espaço em vídeo</h2>
+        </div>
+        <div class="videos__grid" id="videos-grid"></div>
+      </div>
+    </section>
+
+    <section class="depoimentos" id="depoimentos">
+      <div class="container">
+        <div class="section-heading" data-reveal>
+          <span class="eyebrow">Depoimentos</span>
+          <h2>Quem já viveu esse momento</h2>
+        </div>
+        <div class="depoimentos__grid" id="depoimentos-grid"></div>
+      </div>
+    </section>
+
+    <section class="localizacao" id="localizacao">
+      <div class="container localizacao__grid">
+        <div class="localizacao__info" data-reveal>
+          <span class="eyebrow">Localização</span>
+          <h2>Como chegar</h2>
+          <p id="loc-endereco">Rua Nossa Senhora da Conceição, 96 — Queimados, RJ</p>
+          <a class="btn btn--primary" id="como-chegar" href="https://www.google.com/maps/dir/?api=1&destination=Rua+Nossa+Senhora+da+Concei%C3%A7%C3%A3o%2C+96%2C+Queimados%2C+RJ" target="_blank" rel="noopener">Como chegar</a>
+        </div>
+        <div class="localizacao__mapa" data-reveal>
+          <iframe
+            title="Mapa do Espaço Primavera"
+            src="https://www.google.com/maps?q=Rua+Nossa+Senhora+da+Concei%C3%A7%C3%A3o,+96,+Queimados,+RJ&output=embed"
+            width="100%" height="100%" style="border:0" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape" id="contato">
+    <div class="container rodape__grid">
+      <div class="rodape__marca">
+        <img src="/images/logo.jpg" alt="Espaço Primavera" width="48" height="48" />
+        <p>Espaço Primavera<br />Festas &amp; eventos</p>
+      </div>
+
+      <div class="rodape__info">
+        <h3>Contato</h3>
+        <p><strong>Endereço:</strong> <span id="footer-endereco">Rua Nossa Senhora da Conceição, 96 — Queimados, RJ</span></p>
+        <p><strong>Telefone:</strong> <a id="footer-telefone" href="https://wa.me/5521982542783" target="_blank" rel="noopener">(21) 98254-2783</a></p>
+        <p><strong>Instagram:</strong> <a id="footer-instagram" href="https://www.instagram.com/espacoprimaveraoficial/" target="_blank" rel="noopener">@espacoprimaveraoficial</a></p>
+        <p><strong>Horário:</strong> <span id="footer-horario">Todos os dias, das 10:00 às 22:00</span></p>
+      </div>
+
+      <div class="rodape__cta">
+        <a class="btn btn--whatsapp btn--lg" id="whatsapp-footer" href="https://wa.me/5521982542783" target="_blank" rel="noopener">Fale no WhatsApp</a>
+      </div>
+    </div>
+    <div class="rodape__baixo container">
+      <p>&copy; <span id="ano-atual">2026</span> Espaço Primavera. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="Foto ampliada">
+    <button class="lightbox__close" type="button" data-lightbox-close aria-label="Fechar">&times;</button>
+    <button class="lightbox__nav lightbox__nav--prev" type="button" id="lightbox-prev" aria-label="Foto anterior">&#8249;</button>
+    <img class="lightbox__img" id="lightbox-img" alt="" />
+    <button class="lightbox__nav lightbox__nav--next" type="button" id="lightbox-next" aria-label="Próxima foto">&#8250;</button>
+  </div>
+
+  <div class="floating-contact">
+    <a class="fab fab--instagram" id="instagram-float" href="https://www.instagram.com/espacoprimaveraoficial/" target="_blank" rel="noopener" aria-label="Instagram do Espaço Primavera">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+        <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+        <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+      </svg>
+    </a>
+    <a class="fab fab--whatsapp" id="whatsapp-float" href="https://wa.me/5521982542783" target="_blank" rel="noopener" aria-label="Fale no WhatsApp com o Espaço Primavera">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.6 6.3A8.8 8.8 0 0 0 3.7 16.9L3 21l4.2-.7a8.8 8.8 0 0 0 12.5-8 8.8 8.8 0 0 0-2.1-6zM12 19.4a7.4 7.4 0 0 1-3.8-1l-.3-.2-2.5.4.4-2.4-.2-.3A7.4 7.4 0 1 1 19.4 12 7.4 7.4 0 0 1 12 19.4zm4-5.5c-.2-.1-1.3-.6-1.5-.7s-.4-.1-.5.1-.6.7-.7.9-.3.2-.5.1a6 6 0 0 1-1.8-1.1 6.7 6.7 0 0 1-1.2-1.5c-.1-.2 0-.4.1-.5l.4-.4.2-.4v-.4c-.1-.1-.5-1.3-.7-1.7s-.4-.4-.5-.4h-.4a.9.9 0 0 0-.6.3 2.7 2.7 0 0 0-.8 2 4.6 4.6 0 0 0 1 2.5 10.6 10.6 0 0 0 4.1 3.6c.6.2 1 .4 1.4.5a3.3 3.3 0 0 0 1.5.1 2.5 2.5 0 0 0 1.6-1.1 2 2 0 0 0 .1-1.1c-.1-.1-.2-.2-.4-.3z"/></svg>
+    </a>
+  </div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
